@@ -3,7 +3,6 @@ import {
   LayoutDashboard,
   Ticket,
   Users,
-  UserRound,
   Settings,
   ChartNoAxesCombined,
   Inbox,
@@ -47,6 +46,13 @@ function App() {
   const [role, setRole] = useState("Manager");
   const [activePage, setActivePage] = useState("Overview");
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [todayLabel] = useState(() =>
+    new Date().toLocaleDateString("en-IN", {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+    })
+  );
 
   const handleRoleChange = (event) => {
     const nextRole = event.target.value;
@@ -188,11 +194,7 @@ function App() {
 
             <div className="date-display">
               <span>Today</span>
-              <strong>{new Date().toLocaleDateString("en-IN", {
-                day: "numeric",
-                month: "short",
-                year: "numeric",
-              })}</strong>
+              <strong>{todayLabel}</strong>
             </div>
           </div>
 

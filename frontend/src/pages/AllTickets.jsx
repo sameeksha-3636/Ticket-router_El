@@ -33,7 +33,24 @@ export default function AllTickets() {
   }
 
   useEffect(() => {
-    loadTickets();
+    let active = true;
+
+    getTickets({ limit: 200 })
+      .then((data) => {
+        if (active) setTickets(data.tickets || []);
+      })
+      .catch((err) => {
+        if (active) {
+          setError(err.response?.data?.detail || err.message || "Unable to load tickets.");
+        }
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const queues = useMemo(

@@ -23,11 +23,6 @@ import {
   getTickets,
 } from "../services/api";
 
-const formatDate = (value) => {
-  if (!value) return "—";
-  return new Date(value.replace(" ", "T") + "Z").toLocaleString();
-};
-
 function MetricCard({ title, value, subtitle, icon: Icon }) {
   return (
     <div className="metric-card">
@@ -75,7 +70,36 @@ export default function ManagerDashboard() {
   }
 
   useEffect(() => {
-    loadDashboard();
+    let active = true;
+
+    Promise.all([
+      getDashboardSummary(),
+      getQueueReport(),
+      getTickets({ limit: 8 }),
+    ])
+      .then(([summaryData, queueData, ticketData]) => {
+        if (!active) return;
+        setSummary(summaryData);
+        setQueues(queueData.queues || []);
+        setTickets(ticketData.tickets || []);
+      })
+      .catch((err) => {
+        console.error("Dashboard loading error:", err);
+        if (active) {
+          setError(
+            err.response?.data?.detail ||
+            err.message ||
+            "Unable to connect to TicketRouter API."
+          );
+        }
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
   }, []);
 
   const stats = summary?.summary || {};
