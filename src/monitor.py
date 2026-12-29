@@ -1,6 +1,7 @@
 
 import os
 import json
+import time
 import requests
 import pandas as pd
 
@@ -41,14 +42,38 @@ def build_monitoring_features(
     })
 
 
-def fetch_production_tickets():
-    response = requests.get(API_URL, timeout=60)
-    response.raise_for_status()
+def fetch_production_tickets(max_attempts=5, retry_delay=15):
+    retryable_statuses = {502, 503, 504}
+    last_error = None
+
+    for attempt in range(1, max_attempts + 1):
+        try:
+            response = requests.get(API_URL, timeout=60)
+            if response.status_code in retryable_statuses and attempt < max_attempts:
+                print(
+                    f"API returned HTTP {response.status_code} "
+                    f"(attempt {attempt}/{max_attempts}); retrying in {retry_delay}s..."
+                )
+                time.sleep(retry_delay)
+                continue
+            response.raise_for_status()
+            break
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            last_error = exc
+            if attempt == max_attempts:
+                raise
+            print(
+                f"API request failed ({exc}) "
+                f"(attempt {attempt}/{max_attempts}); retrying in {retry_delay}s..."
+            )
+            time.sleep(retry_delay)
+    else:
+        raise last_error or RuntimeError("Failed to reach production tickets API.")
 
     tickets = response.json().get("tickets", [])
 
     if not tickets:
-        raise RuntimeError("No production tickets available.")
+        return pd.DataFrame(columns=["subject", "description", "queue"])
 
     return pd.DataFrame([
         {
@@ -79,6 +104,13 @@ def run_monitoring():
     reference["queue"] = reference["queue"].astype(str)
 
     production_raw = fetch_production_tickets()
+
+    if production_raw.empty:
+        print(
+            "No production tickets available yet "
+            "(the Render API returned 0 tickets); skipping drift report."
+        )
+        return None
 
     current = build_monitoring_features(production_raw)
 
