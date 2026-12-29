@@ -117,9 +117,8 @@ jobs:
       - name: Build and push Docker image
         uses: docker/build-push-action@v6
         with:
-          context: .
-          push: true
-          tags: |
-  ghcr.io/sameeksha-3636/ticket-router_el:latest
-  ghcr.io/sameeksha-3636/ticket-router_el:${{ github.sha }}
-
+         context: .
+         push: true
+         tags: |
+              ghcr.io/${{ github.repository }}:latest
+              ghcr.io/${{ github.repository }}:${{ github.sha }}
