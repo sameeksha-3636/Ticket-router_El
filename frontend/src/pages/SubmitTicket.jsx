@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Send, CheckCircle2, Sparkles, AlertCircle } from "lucide-react";
-import { createTicket } from "../services/api";
+import { createTicket, formatApiError } from "../services/api";
 
 export default function SubmitTicket() {
   const [form, setForm] = useState({
@@ -37,11 +37,7 @@ export default function SubmitTicket() {
         priority: "Medium",
       });
     } catch (err) {
-      setError(
-        err.response?.data?.detail ||
-        err.message ||
-        "Unable to submit ticket. Please try again."
-      );
+      setError(formatApiError(err, "Unable to submit ticket. Please try again."));
     } finally {
       setLoading(false);
     }

@@ -18,6 +18,7 @@ import {
 } from "recharts";
 
 import {
+  formatApiError,
   getDashboardSummary,
   getQueueReport,
   getTickets,
@@ -59,11 +60,7 @@ export default function ManagerDashboard() {
       setTickets(ticketData.tickets || []);
     } catch (err) {
       console.error("Dashboard loading error:", err);
-      setError(
-        err.response?.data?.detail ||
-        err.message ||
-        "Unable to connect to TicketRouter API."
-      );
+      setError(formatApiError(err, "Unable to connect to TicketRouter API."));
     } finally {
       setLoading(false);
     }
@@ -86,11 +83,7 @@ export default function ManagerDashboard() {
       .catch((err) => {
         console.error("Dashboard loading error:", err);
         if (active) {
-          setError(
-            err.response?.data?.detail ||
-            err.message ||
-            "Unable to connect to TicketRouter API."
-          );
+          setError(formatApiError(err, "Unable to connect to TicketRouter API."));
         }
       })
       .finally(() => {
@@ -281,13 +274,13 @@ export default function ManagerDashboard() {
                       </td>
                       <td>{ticket.assigned_queue || "Unassigned"}</td>
                       <td>
-                        <span className={`priority priority-${ticket.priority.toLowerCase()}`}>
-                          {ticket.priority}
+                        <span className={`priority priority-${(ticket.priority || "medium").toLowerCase()}`}>
+                          {ticket.priority || "Medium"}
                         </span>
                       </td>
                       <td>
-                        <span className={`ticket-status status-${ticket.status.toLowerCase().replace(" ", "-")}`}>
-                          {ticket.status}
+                        <span className={`ticket-status status-${(ticket.status || "open").toLowerCase().replaceAll(" ", "-")}`}>
+                          {ticket.status || "Open"}
                         </span>
                       </td>
                       <td>

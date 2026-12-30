@@ -4,7 +4,7 @@ import {
   RefreshCw, Search, AlertCircle, ChevronDown, ChevronUp,
   Ticket, User, Mail, CalendarDays
 } from "lucide-react";
-import { getTickets } from "../services/api";
+import { formatApiError, getTickets } from "../services/api";
 
 const STATUSES = ["Open", "In Progress", "Pending", "Resolved", "Closed"];
 const PRIORITIES = ["Low", "Medium", "High", "Urgent"];
@@ -26,7 +26,7 @@ export default function AllTickets() {
       const data = await getTickets({ limit: 200 });
       setTickets(data.tickets || []);
     } catch (err) {
-      setError(err.response?.data?.detail || err.message || "Unable to load tickets.");
+      setError(formatApiError(err, "Unable to load tickets."));
     } finally {
       setLoading(false);
     }
@@ -41,7 +41,7 @@ export default function AllTickets() {
       })
       .catch((err) => {
         if (active) {
-          setError(err.response?.data?.detail || err.message || "Unable to load tickets.");
+          setError(formatApiError(err, "Unable to load tickets."));
         }
       })
       .finally(() => {

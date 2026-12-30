@@ -34,7 +34,7 @@ app.add_middleware(
         origin.strip()
         for origin in os.getenv(
             "TICKETROUTER_CORS_ORIGINS",
-            "http://127.0.0.1:5173,http://localhost:5173"
+            "http://127.0.0.1:5173,http://localhost:5173,https://ticketrouter-frontend.onrender.com"
         ).split(",")
         if origin.strip()
     ],
@@ -66,11 +66,16 @@ def create_ticket(ticket: TicketCreate):
     if ticket.priority not in ["Low", "Medium", "High", "Urgent"]:
         raise HTTPException(status_code=400, detail="Invalid priority")
 
+    ticket_text = f"{ticket.subject.strip()} {ticket.description.strip()}".strip()
+    if not ticket_text:
+        raise HTTPException(status_code=400, detail="Ticket text cannot be empty")
+
     predictor = app.state.predictor
 
-    prediction = predictor.predict(
-        ticket.subject + " " + ticket.description
-    )
+    try:
+        prediction = predictor.predict(ticket_text)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
 
     needs_review = (
         prediction["confidence"] < CONFIDENCE_THRESHOLD
@@ -268,12 +273,12 @@ def report_summary():
         totals = connection.execute("""
             SELECT
                 COUNT(*) AS total_tickets,
-                SUM(CASE WHEN status = 'Open' THEN 1 ELSE 0 END) AS open_tickets,
-                SUM(CASE WHEN status = 'In Progress' THEN 1 ELSE 0 END) AS in_progress,
-                SUM(CASE WHEN status = 'Pending' THEN 1 ELSE 0 END) AS pending,
-                SUM(CASE WHEN status = 'Resolved' THEN 1 ELSE 0 END) AS resolved,
-                SUM(CASE WHEN status = 'Closed' THEN 1 ELSE 0 END) AS closed,
-                SUM(CASE WHEN needs_review = 1 THEN 1 ELSE 0 END) AS needs_review
+                COALESCE(SUM(CASE WHEN status = 'Open' THEN 1 ELSE 0 END), 0) AS open_tickets,
+                COALESCE(SUM(CASE WHEN status = 'In Progress' THEN 1 ELSE 0 END), 0) AS in_progress,
+                COALESCE(SUM(CASE WHEN status = 'Pending' THEN 1 ELSE 0 END), 0) AS pending,
+                COALESCE(SUM(CASE WHEN status = 'Resolved' THEN 1 ELSE 0 END), 0) AS resolved,
+                COALESCE(SUM(CASE WHEN status = 'Closed' THEN 1 ELSE 0 END), 0) AS closed,
+                COALESCE(SUM(CASE WHEN needs_review = 1 THEN 1 ELSE 0 END), 0) AS needs_review
             FROM tickets
         """).fetchone()
 

@@ -1,19 +1,31 @@
 import os
 import sqlite3
+from contextlib import contextmanager
 from pathlib import Path
 
 
 DEFAULT_DB = Path(__file__).resolve().parents[1] / "ticketrouter.db"
 
 
+@contextmanager
 def get_connection():
-    db_path = os.getenv("TICKETROUTER_DB", str(DEFAULT_DB))
+    db_path = Path(os.getenv("TICKETROUTER_DB", str(DEFAULT_DB)))
+    db_path.parent.mkdir(parents=True, exist_ok=True)
 
-    connection = sqlite3.connect(db_path)
+    connection = sqlite3.connect(str(db_path), timeout=30.0)
     connection.row_factory = sqlite3.Row
     connection.execute("PRAGMA foreign_keys = ON")
+    connection.execute("PRAGMA busy_timeout = 30000")
+    connection.execute("PRAGMA journal_mode = WAL")
 
-    return connection
+    try:
+        yield connection
+        connection.commit()
+    except Exception:
+        connection.rollback()
+        raise
+    finally:
+        connection.close()
 
 
 def init_db():
