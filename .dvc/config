@@ -1,4 +1,6 @@
 [core]
     remote = storage
+[cache]
+    dir = /content/drive/MyDrive/dvc-cache
 ['remote "storage"']
     url = /content/drive/MyDrive/ticketrouter-dvc
