@@ -37,45 +37,42 @@ stages:
       md5: 68d26e61f4dfe93f0057a3d88a83d412
       size: 110
   train:
-    cmd: python -m src.train
+    cmd: python src/train.py
     deps:
-    - path: data/prepared
+    - path: data/processed/test.csv
       hash: md5
-      md5: 9ac91afaa48633cbe793ba4bc24f61ed.dir
-      size: 9273004
-      nfiles: 2
-    - path: src/features.py
+      md5: f36971f1fc7eff404a3f0ff21fae4973
+      size: 16646
+    - path: data/processed/train.csv
       hash: md5
-      md5: 0b3ffb8d3b1b16e9832b5d86c966d10c
-      size: 2188
-    - path: src/model.py
-      hash: md5
-      md5: e8ebc75f6fc6c1d0b8b4aedd3e5689ca
-      size: 1221
+      md5: 545d57502c6643333610f3b68ff55153
+      size: 66563
     - path: src/train.py
       hash: md5
-      md5: 4a90ad0949324e03b636d741f49193e5
-      size: 11596
-    params:
-      params.yaml:
-        features:
-          ngrams: 2
-          min_count: 2
-          buckets: 200000
-        train:
-          dim: 50
-          epochs: 10
-          lr: 0.5
-          batch_size: 32
-          seed: 42
-          class_weighting: false
+      md5: fef088bd571765662a30f24b42387253
+      size: 3337
     outs:
-    - path: metrics/fasttext.json
+    - path: models/ticket_router_model.pkl
       hash: md5
-      md5: a8da3e709e15db1c9f8d6848ae348af7
-      size: 237
-    - path: models
+      md5: 9629fbc3413f4353a024158cc8bd0a04
+      size: 86636
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+    - path: data/raw/tickets.csv
       hash: md5
-      md5: 750a84fc5054b2de1ce37cd86c6247b6.dir
-      size: 81858434
-      nfiles: 5
+      md5: 4a82d2f1640152c8b40dfb876053e7d8
+      size: 85004
+    - path: src/preprocess.py
+      hash: md5
+      md5: bdce87036fab3e2a539cb62da03fb9d6
+      size: 1370
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: f36971f1fc7eff404a3f0ff21fae4973
+      size: 16646
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 545d57502c6643333610f3b68ff55153
+      size: 66563

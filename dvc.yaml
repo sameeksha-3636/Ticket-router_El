@@ -1,35 +1,19 @@
 
 stages:
-  prepare:
-    cmd: python -m src.prepare
+  preprocess:
+    cmd: python src/preprocess.py
     deps:
-      - src/prepare.py
-    params:
-      - data
+      - src/preprocess.py
+      - data/raw/tickets.csv
     outs:
-      - data/prepared
-
-  baseline:
-    cmd: python -m src.baseline
-    deps:
-      - src/baseline.py
-      - data/prepared
-    metrics:
-      - metrics/baseline.json:
-          cache: false
+      - data/processed/train.csv
+      - data/processed/test.csv
 
   train:
-    cmd: python -m src.train
+    cmd: python src/train.py
     deps:
       - src/train.py
-      - src/model.py
-      - src/features.py
-      - data/prepared
-    params:
-      - features
-      - train
+      - data/processed/train.csv
+      - data/processed/test.csv
     outs:
-      - models
-    metrics:
-      - metrics/fasttext.json:
-          cache: false
+      - models/ticket_router_model.pkl
