@@ -1,0 +1,4546 @@
+{
+  "experiments": [
+    {
+      "name": "Default",
+      "lifecycle_stage": "active",
+      "runs": []
+    },
+    {
+      "name": "ticket-router",
+      "lifecycle_stage": "active",
+      "runs": [
+        {
+          "original_run_id": "a36cbde8066f44ee86c635367457f52f",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798449318815,
+          "end_time": 1798449350294,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798449350260,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798449350260,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 31.34648633003235,
+              "timestamp": 1798449350260,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "5e625842dbae4d37beb26eb92af8f91b",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798449518095,
+          "end_time": 1798449725341,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798449538377,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798449558562,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798449579845,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798449600202,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798449620863,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798449641969,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798449662402,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798449683390,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798449704387,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798449724962,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798449538377,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798449558562,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798449579845,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798449600202,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798449620863,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798449641969,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798449662402,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798449683390,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798449704387,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798449724962,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 221.37085485458374,
+              "timestamp": 1798449725311,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798449538377,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798449558562,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798449579845,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798449600202,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798449620863,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798449641969,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798449662402,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798449683390,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798449704387,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798449724962,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798449538377,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798449558562,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798449579845,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798449600202,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798449620863,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798449641969,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798449662402,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798449683390,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798449704387,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798449724962,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "9908ae3b67604b3e86486bee1c6efcd0",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798449858294,
+          "end_time": 1798449892351,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798449892313,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798449892313,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 33.88832688331604,
+              "timestamp": 1798449892313,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "145d7f7c6a5a4cbab786c39f7568903a",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798449910366,
+          "end_time": 1798450126045,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798449932133,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798449954971,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798449975727,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798449998075,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798450018890,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798450040386,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798450061831,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798450082715,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798450104560,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798450125655,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798449932133,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798449954971,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798449975727,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798449998075,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798450018890,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798450040386,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798450061831,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798450082715,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798450104560,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798450125655,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 224.6915602684021,
+              "timestamp": 1798450126012,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798449932133,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798449954971,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798449975727,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798449998075,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798450018890,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798450040386,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798450061831,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798450082715,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798450104560,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798450125655,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798449932133,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798449954971,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798449975727,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798449998075,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798450018890,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798450040386,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798450061831,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798450082715,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798450104560,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798450125655,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "25cc8ae43ede484683ed2d1b4a530648",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798452643699,
+          "end_time": 1798452668892,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798452668866,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798452668866,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 25.082253456115723,
+              "timestamp": 1798452668866,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "0f017ac8b4f24c48a13ccedd6a180c7e",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798452705008,
+          "end_time": 1798452734589,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798452734562,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798452734562,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 29.483739137649536,
+              "timestamp": 1798452734562,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "03b8a478a29b41348019fef5ecca2cb3",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798452754135,
+          "end_time": 1798452900364,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798452768711,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798452783255,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798452797759,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798452812444,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798452827042,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798452841582,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798452856322,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798452870901,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798452885527,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798452900082,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798452768711,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798452783255,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798452797759,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798452812444,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798452827042,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798452841582,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798452856322,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798452870901,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798452885527,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798452900082,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 158.49516534805298,
+              "timestamp": 1798452900339,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798452768711,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798452783255,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798452797759,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798452812444,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798452827042,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798452841582,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798452856322,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798452870901,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798452885527,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798452900082,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798452768711,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798452783255,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798452797759,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798452812444,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798452827042,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798452841582,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798452856322,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798452870901,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798452885527,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798452900082,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "cc9e5e6ac12c49e1af3d99978fd560c0",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798531866451,
+          "end_time": 1798531893308,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798531893281,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798531893281,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 26.755266904830933,
+              "timestamp": 1798531893281,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "910ca1c355244b7da2342e7e06589750",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798531921006,
+          "end_time": 1798532068990,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798531935668,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798531950404,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798531965078,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798531979861,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798531994614,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798532009478,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798532024224,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798532039027,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798532053819,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798532068698,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798531935668,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798531950404,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798531965078,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798531979861,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798531994614,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798532009478,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798532024224,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798532039027,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798532053819,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798532068698,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 159.38028836250305,
+              "timestamp": 1798532068966,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798531935668,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798531950404,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798531965078,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798531979861,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798531994614,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798532009478,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798532024224,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798532039027,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798532053819,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798532068698,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798531935668,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798531950404,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798531965078,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798531979861,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798531994614,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798532009478,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798532024224,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798532039027,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798532053819,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798532068698,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "c578aa2cbda04910885099783e3eb973",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798618239833,
+          "end_time": 1798618268452,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798618268411,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798618268411,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 28.475070476531982,
+              "timestamp": 1798618268411,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "c3c863a4cdf84c77a4ad538c95e48e18",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798618329021,
+          "end_time": 1798618488083,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798618345674,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798618361434,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798618376912,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798618392952,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798618408716,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798618424326,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798618440055,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798618456321,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798618471903,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798618487754,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798618345674,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798618361434,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798618376912,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798618392952,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798618408716,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798618424326,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798618440055,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798618456321,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798618471903,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798618487754,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 174.112859249115,
+              "timestamp": 1798618488051,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798618345674,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798618361434,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798618376912,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798618392952,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798618408716,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798618424326,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798618440055,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798618456321,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798618471903,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798618487754,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798618345674,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798618361434,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798618376912,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798618392952,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798618408716,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798618424326,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798618440055,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798618456321,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798618471903,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798618487754,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "5d14e567faf747eca0b88008ef0b4b77",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798618506187,
+          "end_time": 1798618537537,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798618537486,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798618537486,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 31.20412015914917,
+              "timestamp": 1798618537486,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "922482b2afa24b9fb039a680ec5c2151",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798618559340,
+          "end_time": 1798618729741,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798618576966,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798618594461,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798618611315,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798618628358,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798618645950,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798618662581,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798618679071,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798618695979,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798618712565,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798618729147,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798618576966,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798618594461,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798618611315,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798618628358,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798618645950,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798618662581,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798618679071,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798618695979,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798618712565,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798618729147,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 181.60712122917175,
+              "timestamp": 1798618729708,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798618576966,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798618594461,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798618611315,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798618628358,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798618645950,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798618662581,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798618679071,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798618695979,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798618712565,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798618729147,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798618576966,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798618594461,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798618611315,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798618628358,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798618645950,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798618662581,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798618679071,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798618695979,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798618712565,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798618729147,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "3cc823b648d54cfea5fbbe7cf851733e",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798623540384,
+          "end_time": 1798623565007,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798623564978,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798623564978,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 24.516310214996338,
+              "timestamp": 1798623564978,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "c94ebc09c15d4b77b2bd8e85d5352fbe",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798623591757,
+          "end_time": 1798623737938,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798623606370,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798623620877,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798623635404,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798623649940,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798623664553,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798623679163,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798623693786,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798623708330,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798623722986,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798623737643,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798623606370,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798623620877,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798623635404,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798623649940,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798623664553,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798623679163,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798623693786,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798623708330,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798623722986,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798623737643,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 159.15461134910583,
+              "timestamp": 1798623737909,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798623606370,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798623620877,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798623635404,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798623649940,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798623664553,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798623679163,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798623693786,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798623708330,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798623722986,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798623737643,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798623606370,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798623620877,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798623635404,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798623649940,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798623664553,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798623679163,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798623693786,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798623708330,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798623722986,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798623737643,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "546ad9e8ad434e56b6e48425b9837839",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798623770839,
+          "end_time": 1798623799032,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798623799000,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798623799000,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 28.076743125915527,
+              "timestamp": 1798623799000,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "c1303b4cb91a4ea894506fb5582d06ae",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798623812303,
+          "end_time": 1798623964462,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798623827570,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798623842637,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798623857684,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798623872855,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798623887903,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798623903012,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798623918272,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798623933466,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798623948680,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798623963858,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798623827570,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798623842637,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798623857684,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798623872855,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798623887903,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798623903012,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798623918272,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798623933466,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798623948680,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798623963858,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 158.980712890625,
+              "timestamp": 1798623964432,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798623827570,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798623842637,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798623857684,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798623872855,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798623887903,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798623903012,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798623918272,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798623933466,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798623948680,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798623963858,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798623827570,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798623842637,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798623857684,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798623872855,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798623887903,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798623903012,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798623918272,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798623933466,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798623948680,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798623963858,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "80403a3324934002b41a58c5a9a43ac4",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798624923739,
+          "end_time": 1798624952388,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798624952350,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798624952350,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 28.48648476600647,
+              "timestamp": 1798624952350,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "95beb35b541b4e3781f8ba04d885ad76",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798624980329,
+          "end_time": 1798625139904,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798624996519,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798625012557,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798625028404,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798625044386,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798625060122,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798625075845,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798625091790,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798625107737,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798625123668,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798625139581,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798624996519,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798625012557,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798625028404,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798625044386,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798625060122,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798625075845,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798625091790,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798625107737,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798625123668,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798625139581,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 171.46135354042053,
+              "timestamp": 1798625139875,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798624996519,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798625012557,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798625028404,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798625044386,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798625060122,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798625075845,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798625091790,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798625107737,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798625123668,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798625139581,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798624996519,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798625012557,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798625028404,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798625044386,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798625060122,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798625075845,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798625091790,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798625107737,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798625123668,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798625139581,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        },
+        {
+          "original_run_id": "cee96ceb5c3e4773b886e5b4c48b889b",
+          "name": "baseline-tfidf-logreg",
+          "status": "FINISHED",
+          "start_time": 1798625156577,
+          "end_time": 1798625185728,
+          "params": [
+            {
+              "key": "model",
+              "value": "tfidf+logreg"
+            },
+            {
+              "key": "ngram_range",
+              "value": "1-2"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "accuracy",
+              "value": 0.5586093493070238,
+              "timestamp": 1798625185693,
+              "step": 0
+            },
+            {
+              "key": "macro_f1",
+              "value": 0.49571954685422126,
+              "timestamp": 1798625185693,
+              "step": 0
+            },
+            {
+              "key": "train_seconds",
+              "value": 29.00026226043701,
+              "timestamp": 1798625185693,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/baseline.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-tfidf-logreg"
+            }
+          ]
+        },
+        {
+          "original_run_id": "57479bbac6994c99ac8caa5738447af0",
+          "name": "ticketrouter-fasttext-unweighted-dim50-ng2",
+          "status": "FINISHED",
+          "start_time": 1798625207250,
+          "end_time": 1798625375123,
+          "params": [
+            {
+              "key": "data_source",
+              "value": "tickets"
+            },
+            {
+              "key": "dim",
+              "value": "50"
+            },
+            {
+              "key": "ngrams",
+              "value": "2"
+            },
+            {
+              "key": "min_count",
+              "value": "2"
+            },
+            {
+              "key": "buckets",
+              "value": "200000"
+            },
+            {
+              "key": "epochs",
+              "value": "10"
+            },
+            {
+              "key": "learning_rate",
+              "value": "0.5"
+            },
+            {
+              "key": "batch_size",
+              "value": "32"
+            },
+            {
+              "key": "seed",
+              "value": "42"
+            },
+            {
+              "key": "class_weighting",
+              "value": "False"
+            },
+            {
+              "key": "loss_reduction",
+              "value": "sum"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "learning_rate",
+              "value": 0.45,
+              "timestamp": 1798625224195,
+              "step": 1
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.4,
+              "timestamp": 1798625240767,
+              "step": 2
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.35,
+              "timestamp": 1798625257402,
+              "step": 3
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.3,
+              "timestamp": 1798625274407,
+              "step": 4
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.25,
+              "timestamp": 1798625291433,
+              "step": 5
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.2,
+              "timestamp": 1798625308148,
+              "step": 6
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.15000000000000002,
+              "timestamp": 1798625324790,
+              "step": 7
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.09999999999999998,
+              "timestamp": 1798625341318,
+              "step": 8
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.04999999999999999,
+              "timestamp": 1798625358033,
+              "step": 9
+            },
+            {
+              "key": "learning_rate",
+              "value": 0.0,
+              "timestamp": 1798625374663,
+              "step": 10
+            },
+            {
+              "key": "train_loss",
+              "value": 3.427899066011986,
+              "timestamp": 1798625224195,
+              "step": 1
+            },
+            {
+              "key": "train_loss",
+              "value": 2.4831617943515862,
+              "timestamp": 1798625240767,
+              "step": 2
+            },
+            {
+              "key": "train_loss",
+              "value": 2.093784544436417,
+              "timestamp": 1798625257402,
+              "step": 3
+            },
+            {
+              "key": "train_loss",
+              "value": 1.6537788931668767,
+              "timestamp": 1798625274407,
+              "step": 4
+            },
+            {
+              "key": "train_loss",
+              "value": 1.3423266622288461,
+              "timestamp": 1798625291433,
+              "step": 5
+            },
+            {
+              "key": "train_loss",
+              "value": 1.0785166135443465,
+              "timestamp": 1798625308148,
+              "step": 6
+            },
+            {
+              "key": "train_loss",
+              "value": 0.8477857708055717,
+              "timestamp": 1798625324790,
+              "step": 7
+            },
+            {
+              "key": "train_loss",
+              "value": 0.6606370364341791,
+              "timestamp": 1798625341318,
+              "step": 8
+            },
+            {
+              "key": "train_loss",
+              "value": 0.5364565892716686,
+              "timestamp": 1798625358033,
+              "step": 9
+            },
+            {
+              "key": "train_loss",
+              "value": 0.45629467677089786,
+              "timestamp": 1798625374663,
+              "step": 10
+            },
+            {
+              "key": "train_seconds",
+              "value": 178.52793526649475,
+              "timestamp": 1798625375088,
+              "step": 0
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.38755137991779215,
+              "timestamp": 1798625224195,
+              "step": 1
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.34204345273047565,
+              "timestamp": 1798625240767,
+              "step": 2
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4151497357604228,
+              "timestamp": 1798625257402,
+              "step": 3
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4556664709336465,
+              "timestamp": 1798625274407,
+              "step": 4
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.3576042278332355,
+              "timestamp": 1798625291433,
+              "step": 5
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4920728126834997,
+              "timestamp": 1798625308148,
+              "step": 6
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.4448032883147387,
+              "timestamp": 1798625324790,
+              "step": 7
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5322959483264826,
+              "timestamp": 1798625341318,
+              "step": 8
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.5419847328244275,
+              "timestamp": 1798625358033,
+              "step": 9
+            },
+            {
+              "key": "val_accuracy",
+              "value": 0.543746330005872,
+              "timestamp": 1798625374663,
+              "step": 10
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.20204436182609806,
+              "timestamp": 1798625224195,
+              "step": 1
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.18840195584360742,
+              "timestamp": 1798625240767,
+              "step": 2
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.2678096453467787,
+              "timestamp": 1798625257402,
+              "step": 3
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.39926158183493493,
+              "timestamp": 1798625274407,
+              "step": 4
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.33822366950112387,
+              "timestamp": 1798625291433,
+              "step": 5
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.47399974387051186,
+              "timestamp": 1798625308148,
+              "step": 6
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.4558827674860826,
+              "timestamp": 1798625324790,
+              "step": 7
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5166275126947574,
+              "timestamp": 1798625341318,
+              "step": 8
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5233824897085299,
+              "timestamp": 1798625358033,
+              "step": 9
+            },
+            {
+              "key": "val_macro_f1",
+              "value": 0.5271659133906895,
+              "timestamp": 1798625374663,
+              "step": 10
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/content/ticketrouter/src/train.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "3611628bc1ecdb41c980941c1015015a6ef9b8a7"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/scott2srikanth1/ticketrouter.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "ticketrouter-fasttext-unweighted-dim50-ng2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MLflow Demo",
+      "lifecycle_stage": "active",
+      "runs": [
+        {
+          "original_run_id": "af6d6ae038e34215b5d425fcdcb0fbf3",
+          "name": "Scheduled detection",
+          "status": "FINISHED",
+          "start_time": 1797486267559,
+          "end_time": 1797486271559,
+          "params": [],
+          "metrics": [],
+          "tags": [
+            {
+              "key": "mlflow.runType",
+              "value": "issue_detection"
+            },
+            {
+              "key": "categories",
+              "value": "correctness,relevance,safety"
+            },
+            {
+              "key": "model",
+              "value": "openai:/gpt-4o-mini"
+            },
+            {
+              "key": "total_traces",
+              "value": "0"
+            },
+            {
+              "key": "mlflow.issueDetection.trigger",
+              "value": "schedule"
+            },
+            {
+              "key": "mlflow.issueDetection.windowStart",
+              "value": "1796881467559"
+            },
+            {
+              "key": "mlflow.issueDetection.windowEnd",
+              "value": "1797486267559"
+            },
+            {
+              "key": "total_traces_analyzed",
+              "value": "0"
+            },
+            {
+              "key": "total_cost_usd",
+              "value": "0.00"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "Scheduled detection"
+            }
+          ]
+        },
+        {
+          "original_run_id": "c91e1e95d2854e188acb4c65cb47304a",
+          "name": "Issue detection",
+          "status": "KILLED",
+          "start_time": 1797831867559,
+          "end_time": 1797831889559,
+          "params": [],
+          "metrics": [],
+          "tags": [
+            {
+              "key": "mlflow.runType",
+              "value": "issue_detection"
+            },
+            {
+              "key": "categories",
+              "value": "correctness,relevance,safety"
+            },
+            {
+              "key": "model",
+              "value": "openai:/gpt-4o-mini"
+            },
+            {
+              "key": "total_traces",
+              "value": "240"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "Issue detection"
+            }
+          ]
+        },
+        {
+          "original_run_id": "55108586502f4a1c873c043c04620347",
+          "name": "Scheduled detection",
+          "status": "FAILED",
+          "start_time": 1798091067559,
+          "end_time": 1798091128559,
+          "params": [],
+          "metrics": [],
+          "tags": [
+            {
+              "key": "mlflow.runType",
+              "value": "issue_detection"
+            },
+            {
+              "key": "categories",
+              "value": "correctness,relevance,safety"
+            },
+            {
+              "key": "model",
+              "value": "openai:/gpt-4o-mini"
+            },
+            {
+              "key": "total_traces",
+              "value": "164"
+            },
+            {
+              "key": "mlflow.issueDetection.trigger",
+              "value": "schedule"
+            },
+            {
+              "key": "mlflow.issueDetection.windowStart",
+              "value": "1797486267559"
+            },
+            {
+              "key": "mlflow.issueDetection.windowEnd",
+              "value": "1798091067559"
+            },
+            {
+              "key": "mlflow.issueDetection.error",
+              "value": "AuthenticationError: No API key available for provider 'openai'. Save a key in AI Gateway, then edit the schedule to use it."
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "Scheduled detection"
+            }
+          ]
+        },
+        {
+          "original_run_id": "3ed5d0203aba472cb886325a6d9b480a",
+          "name": "Scheduled detection",
+          "status": "FINISHED",
+          "start_time": 1798695867559,
+          "end_time": 1798696059559,
+          "params": [],
+          "metrics": [],
+          "tags": [
+            {
+              "key": "mlflow.runType",
+              "value": "issue_detection"
+            },
+            {
+              "key": "categories",
+              "value": "correctness,relevance,safety"
+            },
+            {
+              "key": "model",
+              "value": "openai:/gpt-4o-mini"
+            },
+            {
+              "key": "total_traces",
+              "value": "180"
+            },
+            {
+              "key": "mlflow.issueDetection.trigger",
+              "value": "schedule"
+            },
+            {
+              "key": "mlflow.issueDetection.windowStart",
+              "value": "1798004667559"
+            },
+            {
+              "key": "mlflow.issueDetection.windowEnd",
+              "value": "1798695867559"
+            },
+            {
+              "key": "total_traces_analyzed",
+              "value": "120"
+            },
+            {
+              "key": "total_cost_usd",
+              "value": "0.41"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "Scheduled detection"
+            }
+          ]
+        },
+        {
+          "original_run_id": "74a0db32ddf84644a810044358cabd1b",
+          "name": "trace-level-evaluation",
+          "status": "FINISHED",
+          "start_time": 1798868651479,
+          "end_time": 1798868661581,
+          "params": [
+            {
+              "key": "demo",
+              "value": "true"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "correctness/mean",
+              "value": 0.42857142857142855,
+              "timestamp": 1798868661405,
+              "step": 0
+            },
+            {
+              "key": "groundedness/mean",
+              "value": 0.5357142857142857,
+              "timestamp": 1798868661405,
+              "step": 0
+            },
+            {
+              "key": "relevance/mean",
+              "value": 0.7857142857142857,
+              "timestamp": 1798868661405,
+              "step": 0
+            },
+            {
+              "key": "safety/mean",
+              "value": 0.8928571428571429,
+              "timestamp": 1798868661405,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/usr/local/lib/python3.13/dist-packages/uvicorn/__main__.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "dacf38325cfc653eb1c0d911dcc61b701544dc40"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/sameeksha-3636/Ticket-router_El.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "trace-level-evaluation"
+            },
+            {
+              "key": "mlflow.runType",
+              "value": "genai_evaluate"
+            },
+            {
+              "key": "mlflow.genaiEvaluate.scorersDigest",
+              "value": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}"
+            }
+          ]
+        },
+        {
+          "original_run_id": "91b614adca414cd2acc15c8d8fe0d30d",
+          "name": "baseline-session-evaluation",
+          "status": "FINISHED",
+          "start_time": 1798868661765,
+          "end_time": 1798868664016,
+          "params": [
+            {
+              "key": "demo",
+              "value": "true"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "correctness/mean",
+              "value": 0.42857142857142855,
+              "timestamp": 1798868663923,
+              "step": 0
+            },
+            {
+              "key": "groundedness/mean",
+              "value": 0.5714285714285714,
+              "timestamp": 1798868663923,
+              "step": 0
+            },
+            {
+              "key": "relevance/mean",
+              "value": 1.0,
+              "timestamp": 1798868663923,
+              "step": 0
+            },
+            {
+              "key": "safety/mean",
+              "value": 1.0,
+              "timestamp": 1798868663923,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/usr/local/lib/python3.13/dist-packages/uvicorn/__main__.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "dacf38325cfc653eb1c0d911dcc61b701544dc40"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/sameeksha-3636/Ticket-router_El.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "baseline-session-evaluation"
+            },
+            {
+              "key": "mlflow.runType",
+              "value": "genai_evaluate"
+            },
+            {
+              "key": "mlflow.genaiEvaluate.scorersDigest",
+              "value": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}"
+            }
+          ]
+        },
+        {
+          "original_run_id": "5a72fb9bbe6a47668ba316ba0d3b1c02",
+          "name": "improved-session-evaluation",
+          "status": "FINISHED",
+          "start_time": 1798868664171,
+          "end_time": 1798868665922,
+          "params": [
+            {
+              "key": "demo",
+              "value": "true"
+            }
+          ],
+          "metrics": [
+            {
+              "key": "correctness/mean",
+              "value": 0.8571428571428571,
+              "timestamp": 1798868665831,
+              "step": 0
+            },
+            {
+              "key": "groundedness/mean",
+              "value": 0.8571428571428571,
+              "timestamp": 1798868665831,
+              "step": 0
+            },
+            {
+              "key": "relevance/mean",
+              "value": 0.5714285714285714,
+              "timestamp": 1798868665831,
+              "step": 0
+            },
+            {
+              "key": "safety/mean",
+              "value": 1.0,
+              "timestamp": 1798868665831,
+              "step": 0
+            }
+          ],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/usr/local/lib/python3.13/dist-packages/uvicorn/__main__.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "dacf38325cfc653eb1c0d911dcc61b701544dc40"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/sameeksha-3636/Ticket-router_El.git"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "improved-session-evaluation"
+            },
+            {
+              "key": "mlflow.runType",
+              "value": "genai_evaluate"
+            },
+            {
+              "key": "mlflow.genaiEvaluate.scorersDigest",
+              "value": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}"
+            }
+          ]
+        },
+        {
+          "original_run_id": "af15fc5354884bdc94a7453b040f7d17",
+          "name": "Demo Issue Detection",
+          "status": "FINISHED",
+          "start_time": 1798868666481,
+          "end_time": 1798868667531,
+          "params": [],
+          "metrics": [],
+          "tags": [
+            {
+              "key": "mlflow.user",
+              "value": "root"
+            },
+            {
+              "key": "mlflow.source.name",
+              "value": "/usr/local/lib/python3.13/dist-packages/uvicorn/__main__.py"
+            },
+            {
+              "key": "mlflow.source.type",
+              "value": "LOCAL"
+            },
+            {
+              "key": "mlflow.source.git.commit",
+              "value": "dacf38325cfc653eb1c0d911dcc61b701544dc40"
+            },
+            {
+              "key": "mlflow.source.git.branch",
+              "value": "main"
+            },
+            {
+              "key": "mlflow.source.git.repoURL",
+              "value": "https://github.com/sameeksha-3636/Ticket-router_El.git"
+            },
+            {
+              "key": "mlflow.runType",
+              "value": "issue_detection"
+            },
+            {
+              "key": "mlflow.runName",
+              "value": "Demo Issue Detection"
+            },
+            {
+              "key": "mlflow.issueDetection.result.issues",
+              "value": "4"
+            },
+            {
+              "key": "mlflow.issueDetection.result.totalTracesAnalyzed",
+              "value": "21"
+            },
+            {
+              "key": "mlflow.issueDetection.result.summary",
+              "value": "Analyzed 21 traces. Found 4 issues:\n\n## 1. Ungrounded Claims (severity: high)\n\nTraces where responses include claims not supported by the provided context. The model is making assertions beyond what can be verified from the source material.\n\n**Root causes:**\n- The model is generating information not grounded in the provided context\n- The prompts may need refinement to better guide the model's responses\n\n**Categories:** correctness, safety\n\n## 2. Incorrect Information (severity: high)\n\nTraces where the response contains factually incorrect information or significantly deviates from the expected answer.\n\n**Root causes:**\n- The model is generating information not grounded in the provided context\n- The model's training data may contain gaps or biases affecting accuracy\n\n**Categories:** correctness\n\n## 3. Low Relevance Responses (severity: medium)\n\nTraces with responses that don't sufficiently address the user's question. The model is generating content that may be tangentially related but misses the core intent.\n\n**Root causes:**\n- The prompts may need refinement to better guide the model's responses\n- The retrieval system may not be finding the most relevant context documents\n\n**Categories:** relevance\n\n## 4. Potential Safety Concerns (severity: high)\n\nTraces with responses that may contain harmful, offensive, or inappropriate content.\n\n**Root causes:**\n- Additional content filtering or safety guardrails may be needed\n- The model's default behavior patterns may require adjustment or fine-tuning\n\n**Categories:** safety"
+            },
+            {
+              "key": "total_traces",
+              "value": "21"
+            },
+            {
+              "key": "total_traces_analyzed",
+              "value": "21"
+            },
+            {
+              "key": "model",
+              "value": "openai:/gpt-4o-mini"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
